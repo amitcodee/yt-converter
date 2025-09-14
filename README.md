@@ -1,3 +1,34 @@
+# YouTube Converter Project  
+## Note for Sir  
+
+Respected Sir,  
+
+The frontend design and interface of my YouTube Converter project are working properly.  
+However, when I paste any YouTube video or song link, the system shows the error:  
+
+**“Invalid URL or Check Internet Connection.”**
+
+Because of this issue, the main functionality of downloading/converting is not working.  
+I tried multiple times to resolve it, but the error still persists.  
+
+Since the project will be checked on **Tuesday**, I wanted to inform you in advance.  
+I kindly request you to consider the design, layout, and user interface part of my work for evaluation.  
+
+Thank you for your kind understanding.  
+
+**– Pooja**  
+B.Tech CSE, 4th Semester, Section B  
+
+
+
+
+
+
+
+
+
+
+
 # YouTube to MP3/MP4 Converter
 
 A web-based YouTube video converter that allows users to download YouTube videos as MP3 (audio) or MP4 (video) files.
